@@ -16,7 +16,7 @@ export function Contact() {
     const data = Object.fromEntries(formData.entries())
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/sadikur.r.sadik@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/sadikur.r.sadik7@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -42,8 +42,8 @@ export function Contact() {
   const contactInfo = [
     {
       title: "Email Me",
-      value: "sadikur.r.sadik@gmail.com",
-      href: "mailto:sadikur.r.sadik@gmail.com",
+      value: "sadikur.r.sadik7@gmail.com",
+      href: "mailto:sadikur.r.sadik7@gmail.com",
       icon: Mail,
       label: "Send an email"
     },
